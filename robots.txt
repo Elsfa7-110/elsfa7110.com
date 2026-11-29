@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /test.html
-Disallow: /test.json
-Disallow: /test.yaml
-
-Sitemap: https://elsfa7110.com/sitemap.xml
