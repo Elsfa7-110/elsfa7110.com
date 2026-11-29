@@ -496,15 +496,16 @@ a:focus-visible .arrow {
   left: 50%;
   bottom: -7px;
   transform: translateX(-50%);
-  padding: 4px 8px 3px;
+  padding: 4px 9px 3px;
   border: 2px solid var(--bg);
   background: var(--accent);
   color: var(--accent-ink);
   font-family: var(--mono);
   font-size: 8px;
   font-weight: 500;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .hero-kicker {
