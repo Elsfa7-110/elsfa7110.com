@@ -511,12 +511,12 @@ a:focus-visible .arrow {
 .hero-kicker {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   margin-bottom: 14px;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-2);
 }
@@ -547,10 +547,10 @@ a:focus-visible .arrow {
 .hero-role {
   margin-top: 16px;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.8;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
@@ -1468,7 +1468,7 @@ body:not(.landing) {
   }
 
   .hero-kicker {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 0.16em;
   }
 
@@ -1477,7 +1477,7 @@ body:not(.landing) {
   }
 
   .hero-role {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.12em;
   }
 
@@ -1643,7 +1643,7 @@ body:not(.landing) {
   }
 
   .hero-kicker {
-    font-size: 7px;
+    font-size: 9px;
   }
 
   .social {
