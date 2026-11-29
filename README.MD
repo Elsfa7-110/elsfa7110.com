@@ -37,7 +37,7 @@ Application security · Web &amp; network penetration testing · Vulnerability r
 
 ### This repository
 
-Source for [elsfa7110.com](https://elsfa7110.com): static HTML, CSS, and vanilla JavaScript. No frameworks, no cookies, no trackers.
+Source for [elsfa7110.com](https://elsfa7110.com) — a single-screen security portfolio with a live particle field, plus an archive of disclosures, milestones, and CVE records. Static HTML, CSS, and vanilla JavaScript. No frameworks, no cookies, no trackers.
 
 ```
 index.html              Homepage
