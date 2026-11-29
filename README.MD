@@ -1,28 +1,57 @@
 <p align="center">
-<img src="keepcoding-lVF2HLzjopw-unsplash.jpg">
+  <a href="https://elsfa7110.com"><img src="keepcoding-lVF2HLzjopw-unsplash.jpg" alt="Ahmed Salah Abdalhfaz — application security researcher"></a>
 </p>
 
-### Hello Everyone 👋
+<h1 align="center">Ahmed Salah Abdalhfaz</h1>
 
-### Hi, I'm Ahmed Salah Abdalhfaz (Elsfa7-110) and I'm a Penetration Tester, Application Security Researcher
+<p align="center">
+  <strong>Application security researcher &amp; penetration tester</strong><br>
+  Egypt · GMT+2
+</p>
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-salah-abdalhfaz-5629111b7/)
-[![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=mozilla&logoColor=white)](https://www.elsfa7110.com/)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/Elsfa7110)
-
-7+ years combined operational work experience in penetration tests of enterprise networks and web application, experience in information security field and development that varies from Applications Security, I've discovered and reported various security vulnerabilities as a bug hunter to high profile companies and vendors.
-
-Iam one of the best security researchers in the first quarter and 2nd quarter and Q4 of 2021.
-Placed at the top 100 security researchers in the world in p1 vulnerabilities in BugCrowd
-
-Listed on Google Hall of fame/Apple/U.S. Dept Of Defense/Huawei, IBM, Avira, Harvard, Nokia, McAfee, Scribd, Nvidia, Orange, Achmea, Drexel University, MYOB, Nokia, Philips, Careem, Telekom...There are many more, but there is no place to accommodate the names of the many companies 
-
-Knowledge of Bash Scripting, PHP, SQL, Java, C++, Python, Perl, JavaScript
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Elsfa7-110&" alt="Elsfa7-110" /></p>
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/Elsfa7110?color=1DA1F0&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?screen_name=Elsfa7110)
+<p align="center">
+  <a href="https://elsfa7110.com">Website</a> ·
+  <a href="https://www.linkedin.com/in/ahmed-salah-abdalhfaz-5629111b7">LinkedIn</a> ·
+  <a href="https://twitter.com/Elsfa7110">X / Twitter</a> ·
+  <a href="https://bugcrowd.com/Elsfa7-110">Bugcrowd</a> ·
+  <a href="https://mazoka777.medium.com/">Writing</a>
+</p>
 
 ---
-permalink: /index.html
----
+
+I find the security flaws that automated scanners miss — in web platforms, enterprise networks, and the browsers we all trust — and help teams close them before they become incidents.
+
+Seven-plus years across application security and development, with acknowledgments from Google, Apple, the U.S. Department of Defense, MediaTek, and 19+ organisations.
+
+### Recognition
+
+- **Bugcrowd MVP** — 2021 &amp; 2022
+- **Top 50 in P1 worldwide** — ranked 49th on Bugcrowd (2021)
+- **Hall of fame** — Google, Apple, MediaTek
+- **U.S. Department of Defense** — vulnerability acknowledgment
+- **5 published CVEs** — Apple WebKit, iOS, Mozilla Firefox, Google Closure, Octopus Deploy
+
+### Focus
+
+Application security · Web &amp; network penetration testing · Vulnerability research · Bug bounty
+
+### This repository
+
+Source for [elsfa7110.com](https://elsfa7110.com) — a single-screen security portfolio with a live particle field, plus an archive of disclosures, milestones, and CVE records. Static HTML, CSS, and vanilla JavaScript. No frameworks, no cookies, no trackers.
+
+```
+index.html              Homepage
+archive/                Public disclosure archive
+content/                Milestones & recognition
+cves/                   CVE record
+assets/site/            Design system, scripts, images
+```
+
+Preview locally:
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+Deployed with GitHub Pages.

@@ -1,22 +1,141 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>[xdavidhu/cves]</title>
-    <link rel='shortcut icon' type='image/x-icon' href='/archive/assets/images/xdavid_new.png'/>
-
-    <link href='/assets/global/style.css' rel='stylesheet' type='text/css'>
-    <meta name="viewport" content="initial-scale=0.7">
-    <meta name="theme-color" content="#222" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVE Record — Ahmed Salah Abdalhfaz</title>
+  <meta name="description" content="Published CVE identifiers for vulnerabilities reported by Ahmed Salah Abdalhfaz across Apple WebKit, iOS, Mozilla Firefox, Google Closure Library, and Octopus Deploy.">
+  <meta name="author" content="Ahmed Salah Abdalhfaz">
+  <meta name="theme-color" content="#08090b">
+  <link rel="canonical" href="https://elsfa7110.com/cves/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CVE Record — Ahmed Salah Abdalhfaz">
+  <meta property="og:description" content="Five published CVE identifiers across Apple, Mozilla, Google, and Octopus Deploy.">
+  <meta property="og:url" content="https://elsfa7110.com/cves/">
+  <meta property="og:image" content="https://elsfa7110.com/assets/site/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-    <div class="interactive" style="text-align: center; margin-top: 5em; margin-left: 10%; margin-right: 5%;">
-        <div style="text-align: left;">
-            <h1 style="padding-bottom: 1em;">My CVEs 😎</h1>
-            <h3>- <a href="https://support.apple.com/en-us/HT212528">CVE-2021-30720: Apple/WebKit</a></h3>
-            <h3>- <a href="https://support.apple.com/en-us/HT212317">CVE-2021-1807: Apple/Safari</a></h3>
-            <h3>- <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2020-54/#CVE-2020-26979">CVE-2020-26979: Mozilla/Firefox</a></h3>
-            <h3>- <a href="https://github.com/CVEProject/cvelist/blob/master/2020/8xxx/CVE-2020-8910.json#L36">CVE-2020-8910: Google/Closure</a></h3>
-        </div>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header">
+    <div class="container page-header-inner">
+      <a class="brand" href="/" aria-label="Ahmed Salah Abdalhfaz — home">
+        <span class="brand-mark" aria-hidden="true">110</span>
+        <span class="brand-name">elsfa7<span>—</span>110</span>
+      </a>
+
+      <nav class="page-nav" aria-label="Primary">
+        <a href="/archive/">Disclosures</a>
+        <a href="/content/">Milestones</a>
+        <a href="/cves/">CVE</a>
+        <a class="page-contact" href="https://www.linkedin.com/in/ahmed-salah-abdalhfaz-5629111b7" target="_blank" rel="noopener noreferrer">Contact <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
     </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Index</a>
+          <span aria-hidden="true">/</span>
+          <span>CVE record</span>
+        </nav>
+        <h1>CVE record<span class="accent">.</span></h1>
+        <p class="page-lede">Assigned identifiers for vulnerabilities I have reported — each one a small correction to the software we depend on.</p>
+        <div class="page-meta">
+          <span>05 identifiers</span>
+          <span>2020 — 2022</span>
+          <span>NVD &amp; vendor advisories</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container cve-page">
+      <div class="cve-grid">
+        <article class="cve-card" id="cve-2022-23184">
+          <div class="cve-card-top"><span>CVE-2022-23184</span><span class="year">2022</span></div>
+          <h2>Octopus Deploy — open redirect</h2>
+          <p>When the server&rsquo;s HTTP and HTTPS bindings are configured to localhost, Octopus Server allowed open redirects.</p>
+          <div class="cve-card-foot">
+            <span class="tag">CWE-601</span>
+            <a class="rec-link" href="https://advisories.octopus.com/post/2022/sa2022-02/" target="_blank" rel="noopener noreferrer">Octopus advisory <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="cve-card" id="cve-2021-30720">
+          <div class="cve-card-top"><span>CVE-2021-30720</span><span class="year">2021</span></div>
+          <h2>Apple WebKit — restricted port access</h2>
+          <p>A logic issue allowed a malicious website to access restricted ports on arbitrary servers. Fixed in Safari 14.1.1, iOS 14.6, iPadOS 14.6, macOS Big Sur 11.4, tvOS 14.6, and watchOS 7.5.</p>
+          <div class="cve-card-foot">
+            <span class="tag">CWE-287</span>
+            <a class="rec-link" href="https://support.apple.com/en-us/HT212528" target="_blank" rel="noopener noreferrer">Apple advisory <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="cve-card" id="cve-2021-1807">
+          <div class="cve-card-top"><span>CVE-2021-1807</span><span class="year">2021</span></div>
+          <h2>Apple iOS — arbitrary file write</h2>
+          <p>A validation issue allowed a local user to write arbitrary files. Fixed with improved input sanitization in iOS 14.5, iPadOS 14.5, and watchOS 7.4.</p>
+          <div class="cve-card-foot">
+            <span class="tag">CWE-20</span>
+            <a class="rec-link" href="https://support.apple.com/en-us/HT212317" target="_blank" rel="noopener noreferrer">Apple advisory <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="cve-card" id="cve-2020-26979">
+          <div class="cve-card-top"><span>CVE-2020-26979</span><span class="year">2020</span></div>
+          <h2>Mozilla Firefox — address-bar spoofing</h2>
+          <p>A website could capture an Enter keypress and redirect the user before navigation to the typed address. Fixed in Firefox 84.</p>
+          <div class="cve-card-foot">
+            <span class="tag">CWE-601</span>
+            <a class="rec-link" href="https://www.mozilla.org/en-US/security/advisories/mfsa2020-54/#CVE-2020-26979" target="_blank" rel="noopener noreferrer">Mozilla advisory <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="cve-card" id="cve-2020-8910">
+          <div class="cve-card-top"><span>CVE-2020-8910</span><span class="year">2020</span></div>
+          <h2>Google Closure Library — URL parsing</h2>
+          <p>A URL parsing issue in <code>goog.uri</code> allowed malicious URLs to return the wrong authority. Fixed in Closure Library v20200315.</p>
+          <div class="cve-card-foot">
+            <span class="tag">URL parsing</span>
+            <a class="rec-link" href="https://nvd.nist.gov/vuln/detail/CVE-2020-8910" target="_blank" rel="noopener noreferrer">NVD record <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <a class="cve-card cve-cta" href="/archive/">
+          <div class="cve-card-top"><span>Disclosure archive</span><span class="year">10 reports</span></div>
+          <h2>More than identifiers<span class="accent">.</span></h2>
+          <p>Subdomain takeovers, authentication bypasses, exposed services, and writeups — the full public record.</p>
+          <div class="cve-card-foot">
+            <span>View all disclosures</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </div>
+
+      <p class="cve-source-note">Descriptions adapted from NVD records and vendor security advisories. CVE identifiers link to the original disclosure.</p>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container page-footer-inner">
+      <span>© 2026 Ahmed Salah Abdalhfaz</span>
+      <div class="page-footer-links">
+        <a href="/">Index</a>
+        <a href="https://github.com/Elsfa7-110" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://twitter.com/Elsfa7110" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://bugcrowd.com/Elsfa7-110" target="_blank" rel="noopener noreferrer">Bugcrowd</a>
+        <a href="https://mazoka777.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a>
+        <a href="#top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site/js/main.js" defer></script>
 </body>
 </html>
