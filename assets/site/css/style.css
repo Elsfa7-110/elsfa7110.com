@@ -327,20 +327,20 @@ html:not(.js) .filters {
   align-items: center;
   gap: 8px;
   padding-bottom: 3px;
-  border-bottom: 1px solid var(--line-strong);
+  border-bottom: 1px solid rgba(255, 77, 58, 0.4);
   font-family: var(--mono);
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: var(--accent);
   transition: color 200ms ease, border-color 200ms ease;
 }
 
 .contact-link:hover,
 .contact-link:focus-visible {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--accent-bright);
+  border-color: var(--accent-bright);
 }
 
 .arrow {
@@ -367,19 +367,19 @@ a:focus-visible .arrow {
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--muted-2);
+  color: var(--ink-soft);
 }
 
 .bottombar a {
-  color: var(--muted);
+  color: var(--accent);
   border-bottom: 1px solid transparent;
   padding-bottom: 1px;
   transition: color 200ms ease, border-color 200ms ease;
 }
 
 .bottombar a:hover {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--accent-bright);
+  border-color: var(--accent-bright);
 }
 
 .edge {
@@ -666,7 +666,7 @@ a:focus-visible .arrow {
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--muted-2);
+  color: var(--ink-soft);
 }
 
 /* ============================================================
