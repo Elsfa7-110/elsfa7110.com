@@ -329,9 +329,9 @@ html:not(.js) .filters {
   padding-bottom: 3px;
   border-bottom: 1px solid var(--line-strong);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-soft);
   transition: color 200ms ease, border-color 200ms ease;
@@ -363,9 +363,9 @@ a:focus-visible .arrow {
   flex-wrap: wrap;
   padding: 18px clamp(20px, 4vw, 48px) 24px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-2);
 }
@@ -662,9 +662,9 @@ a:focus-visible .arrow {
 .credentials {
   margin-top: 24px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted-2);
 }
